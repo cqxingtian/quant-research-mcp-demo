@@ -1,0 +1,3 @@
+demo/mcp-demo-server/demo_data/
+__pycache__/
+*.pyc
