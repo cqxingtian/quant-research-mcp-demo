@@ -3,6 +3,7 @@
 > ⚠️ IMPORTANT DISCLAIMER: This project is only a demo for research workflow assistance.
 > It does NOT provide trading strategies, buy/sell signals, market forecasts, or profit guarantees. It is NOT investment advice. All trading decisions and risks are borne solely by the user.
 > Deployment model: Local deployment. Users manage their own LLM API keys and market data.
+> Mirror for mainland China (use this if GitHub is unreachable): https://gitee.com/cqxintian/quant-research-mcp-demo
 
 ## Introduction
 Many quantitative researchers face these common pain points:
