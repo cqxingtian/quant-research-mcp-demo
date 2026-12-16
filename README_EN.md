@@ -98,6 +98,33 @@ Please briefly describe: your use case (individual research / small team), the p
 2. Market data quality, strategy logic and trading judgements are the sole responsibility of the user.
 3. No investment guidance is provided. Any profit or loss resulting from self-directed trading is unrelated to this tool and its author.
 
+## Contributing
+This is a solo project and collaboration is welcome: point out workflow design
+flaws, share metric pitfalls you have hit, contribute anonymized research cases,
+fix bugs, improve docs, translate, or propose new ideas.
+
+- Open an Issue first, then a PR that references it
+- By submitting a PR you grant the maintainer the right to use your contribution
+  in this project and in commercial versions (you keep your copyright)
+- Merged contributors get a free individual license of the full package
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Note: requests for profitable strategies
+or buy/sell signals are out of scope and will be declined.
+
 ## License
-Demo skeleton code: MIT (demo code in this repository only)
-Full commercial package: Proprietary commercial license. Resale and redistribution are prohibited.
+The demo code is licensed under the **PolyForm Noncommercial License 1.0.0**.
+Chinese summary: [LICENSE-zh.md](LICENSE-zh.md).
+
+- ✅ Permitted: personal study, research, experiment, teaching; charitable,
+  educational, public research, public safety/health, environmental and
+  government organizations; modification and redistribution with the license and
+  copyright notice kept intact
+- ❌ Not permitted: **any commercial use**, including internal production use in
+  a company, client delivery, bundling into a sold product, running as a paid or
+  commercial SaaS, or commercial redistribution; relicensing under a more
+  permissive license is also prohibited
+- 💼 Commercial use requires a separate written license:
+  **cqxingtian@gmail.com**, see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md)
+
+The full commercial package is under a separate proprietary license. Resale and
+redistribution are prohibited.
