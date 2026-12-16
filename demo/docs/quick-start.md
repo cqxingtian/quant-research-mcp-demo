@@ -20,7 +20,7 @@ python server.py
 3. 在 MCP 客户端里添加本地 stdio 服务，命令形如：
 ```
 command: python
-args: ["<约对路径>/demo/mcp-demo-server/server.py"]
+args: ["<绝对路径>/demo/mcp-demo-server/server.py"]
 ```
 
 4. 验证连通
